@@ -1,0 +1,72 @@
+.admin-login-page {
+  display: flex;
+  justify-content: center;
+  padding: 110px 20px;
+}
+
+.admin-login-form {
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-gray-300);
+  border-radius: 10px;
+  padding: 34px;
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-login-form h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  font-size: 1.3rem;
+}
+
+.admin-login-form label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+.admin-login-form input {
+  padding: 11px 13px;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.admin-login-form input:focus {
+  outline: none;
+  border-color: var(--color-black);
+}
+
+.admin-login-form button {
+  margin-top: 26px;
+  padding: 13px;
+  background: var(--color-black);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-login-form button:disabled {
+  background: var(--color-gray-500);
+}
+
+.error-msg {
+  background: var(--color-error-bg);
+  color: var(--color-error-text);
+  padding: 11px 15px;
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+}
+
+.restricted-note {
+  text-align: center;
+  color: var(--color-gray-500);
+  font-size: 0.75rem;
+  margin-top: 18px;
+}
