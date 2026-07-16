@@ -14,7 +14,7 @@ const app = express();
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://it-multitechnical-web.onrender.com"
+    "https://itmultitechnical-1.onrender.com"
   ]
 }));
 app.use(express.json());
