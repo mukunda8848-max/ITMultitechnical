@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import api from "../api/axios";
-import "./Projects.css";
+import PageHeader from "../components/PageHeader";
 import Reveal from "../components/Reveal";
+import "./Projects.css";
 
 function Projects() {
   const [projects, setProjects] = useState([]);
@@ -17,23 +18,28 @@ function Projects() {
 
   return (
     <div className="projects-page">
-      <h1>Our Projects</h1>
-      <p className="subtitle">A look at the work we've delivered.</p>
+      <PageHeader title="Our Projects" subtitle="A look at the work we've delivered." />
 
-      {loading && <p>Loading projects...</p>}
-      {error && <p className="error-text">{error}</p>}
-      {!loading && !error && projects.length === 0 && <p>No projects to show yet.</p>}
+      <div className="projects-content">
+        {loading && <p>Loading projects...</p>}
+        {error && <p className="error-text">{error}</p>}
+        {!loading && !error && projects.length === 0 && <p>No projects to show yet.</p>}
 
-      <div className="projects-grid">
-        {projects.map((p, i) => (
-  <Reveal key={p._id} delay={i * 80}>
-    <div className="project-card">
-      {p.imageUrl ? <img src={p.imageUrl} alt={p.title} /> : <div className="image-placeholder">No image</div>}
-      <h3>{p.title}</h3>
-      <p>{p.description}</p>
-    </div>
-  </Reveal>
-))}
+        <div className="projects-grid">
+          {projects.map((p, i) => (
+            <Reveal key={p._id} delay={i * 80}>
+              <div className="project-card">
+                {p.imageUrl ? (
+                  <img src={p.imageUrl} alt={p.title} />
+                ) : (
+                  <div className="image-placeholder">No image</div>
+                )}
+                <h3>{p.title}</h3>
+                <p>{p.description}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
       </div>
     </div>
   );

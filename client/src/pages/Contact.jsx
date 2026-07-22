@@ -1,5 +1,6 @@
 import { useState } from "react";
 import api from "../api/axios";
+import PageHeader from "../components/PageHeader";
 import "./Contact.css";
 
 function Contact() {
@@ -46,9 +47,7 @@ function Contact() {
 
   return (
     <div className="contact-page">
-      <h1>Get in Touch</h1>
-      <p className="subtitle">Send us an enquiry and we'll get back to you.</p>
-
+      <PageHeader title="Get in Touch" subtitle="Send us an enquiry and we'll get back to you." />
       <div className="contact-layout">
         <div className="contact-info">
           <h3>IT Multi Technical & Training Institute Pvt. Ltd.</h3>

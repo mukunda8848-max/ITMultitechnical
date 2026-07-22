@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import api from "../api/axios";
+import PageHeader from "../components/PageHeader";
 import "./Services.css";
 
 function Services() {
@@ -16,8 +17,8 @@ function Services() {
 
   return (
     <div className="services-page">
-      <h1>Our Services</h1>
-      <p className="subtitle">What we offer.</p>
+       <PageHeader title="Our Services" subtitle="What we offer." />
+      <p className="subtitle"></p>
 
       {loading && <p>Loading services...</p>}
       {error && <p className="error-text">{error}</p>}
